@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rate My Meat</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #140C09;
+      color: #F6E7D4;
+      font: 18px/1.5 Georgia, "Iowan Old Style", serif;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+      text-align: center;
+    }
+    h1 {
+      font-family: "Oswald", Impact, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: clamp(2.2rem, 8vw, 3.2rem);
+      line-height: 1.05;
+      margin: 0 0 0.75rem;
+      color: #F6E7D4;
+    }
+    .rule {
+      width: 4.5rem;
+      height: 2px;
+      background: #E4B15C;
+      margin: 0 auto 1.25rem;
+      border: 0;
+    }
+    .tagline {
+      margin: 0;
+      font-size: 1.15rem;
+      color: #F6E7D4;
+    }
+    nav {
+      margin: 2.25rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      justify-content: center;
+    }
+    a { color: #E4B15C; }
+    nav a {
+      text-decoration: none;
+      font-family: "Oswald", Impact, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 1rem;
+      border-bottom: 1px solid transparent;
+    }
+    nav a:hover, nav a:focus { border-bottom-color: #E4B15C; }
+    .contact {
+      margin: 2.5rem 0 0;
+      font-size: 1rem;
+    }
+    .contact a { word-break: break-word; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Rate My Meat</h1>
+    <hr class="rule" />
+    <p class="tagline">Coming soon to Google Play</p>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+    <p class="contact"><a href="mailto:ratemymeatapp@outlook.com">ratemymeatapp@outlook.com</a></p>
+  </main>
+</body>
+</html>
